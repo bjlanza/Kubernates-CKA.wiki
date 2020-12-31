@@ -47,3 +47,7 @@ gcloud compute firewall-rules create \
  --source-ranges 0.0.0.0/0
 
 ```
+
+
+ gcloud compute addresses create kubernetes-controller \
+ --region $(gcloud config get-value compute/region)
